@@ -9,11 +9,31 @@
 <body>
     <nav>
         <ul>
-            <li><a href="index.html"><img src="images/ll_logo_pixels.svg" alt="LOGO"></a></li>
+            <li><a href="index.html"><img src="images/ll_logo_pixels.svg" alt="lifelinked logo"></a></li>
             <li><a href="index.html">Home</a></li>
             <li><a href="game.html">Game</a></li>
             <li><a href="newdeck.html">New Deck</a></li>
         </ul>
     </nav>
+    <div class="hero-image">
+        <form action="https://httpbin.org/post" method="post" target="_blank" id="info-form">
+            <div class="form_container">
+                <h1>Add a Deck</h1>
+                <div class="field">
+                    <label for="player_alias">Player Alias</label>
+                    <input type="text" id="player_alias" name="player_alias" required />
+                </div>
+                <div class="field">
+                    <label for="deck_name">Deck Name</label>
+                    <input type="text" id="deck_name" name="deck_name" required />
+                </div>
+                <button id="submit_button" type="submit">Add Deck</button>
+                <p id="form-message" class="form-message" aria-live="polite" hidden></p>
+            </div>
+        </form>
+    </div>
+    <footer>
+        <p>Copyright &copy; Lifelinked - All rights reserved.</p>
+    </footer>
 </body>
 </html>

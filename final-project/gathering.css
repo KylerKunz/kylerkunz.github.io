@@ -75,26 +75,54 @@ nav ul li a:hover {
   display: flex;
   flex-wrap: wrap;
 }
+.game_space {
+  background-color: #000000;
+}
 
-.left_player_life_counter,
-.right_player_life_counter {
+
+
+#player_1_life_counter,
+#player_2_life_counter,
+#player_3_life_counter,
+#player_4_life_counter {
   display: flex;
   background-color: #272727;
   color: #FFFFFF;
   justify-content: space-around;
+  font-size: x-large;
   align-items: center;
   width: 50%;
   height: 43.5vh;
   border-style: solid;
-  border-color: #FFFFFF;
+  border-color: #000000;
+  border-radius: 15px;
 }
 
-.left_player_life_counter button,
-.right_player_life_counter button {
-  width: 15%;
+#player_1_life_counter button,
+#player_2_life_counter button,
+#player_3_life_counter button,
+#player_4_life_counter button {
+  width: 20%;
   height: 50%;
   font-size: 2em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: inherit;
+  border: none;
+  padding: 15% 5%;
+  border-radius: 15px;
+
 }
+
+#player_1_life_counter button:hover,
+#player_2_life_counter button:hover,
+#player_3_life_counter button:hover,
+#player_4_life_counter button:hover {
+  outline: 3px solid #FFFFFF;
+  outline-offset: 2px;
+}
+
 
 footer {
   background-color: #000000;
@@ -119,10 +147,92 @@ footer {
 }
 
 #start_button:hover {
-  background-color: #4a4a4a;
+  background-color: #272727;
 }
 
 #start_button:focus {
   outline: 3px solid #FFFFFF;
   outline-offset: 2px;
 }
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5em;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: .4em;
+}
+
+.field label,
+legend {
+  font-weight: bold;
+  color: #FFFFFF;
+}
+
+input[type="text"],
+select,
+textarea {
+  font: inherit;
+  padding: .7em .9em;
+  border: 1px solid #272727;
+  border-radius: 8px;
+  background-color: #FFFFFF;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid #000000;
+  outline-offset: 2px;
+}
+
+fieldset {
+  border: 1px solid #FFFFFF;
+  border-radius: 8px;
+  padding: 1em 1.25em;
+  margin: 0;
+}
+
+fieldset label {
+  margin-right: 1.5em;
+}
+
+#submit_button {
+  font: inherit;
+  font-weight: bold;
+  background-color: #000000;
+  color: #FFFFFF;
+  padding: .8em 1.75em;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+form {
+  padding: 2%;
+  display: flex;
+  align-self: center;
+  justify-content: center;
+}
+
+.form_container {
+  display: flex;
+  padding: 1%;
+  flex-direction: column;
+  justify-content: space-around;
+  align-content: space-around;
+  background-color: #272727;
+  gap: 1.5em;
+  border-radius: 2%;
+  color: #FFFFFF;
+}
+

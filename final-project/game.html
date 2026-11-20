@@ -11,34 +11,35 @@
 <body>
     <nav>
         <ul>
-            <li><a href="index.html"><img src="images/ll_logo_pixels.svg" alt="LOGO"></a></li>
+            <li><a href="index.html"><img src="images/ll_logo_pixels.svg" alt="lifelinked logo"></a></li>
             <li><a href="index.html">Home</a></li>
             <li><a href="game.html">Game</a></li>
             <li><a href="newdeck.html">New Deck</a></li>
         </ul>
     </nav>
     <div class="game_space">
-        <div class="left_player_life_counter">
-            <button>+</button>
-            <H1>40</H1>
-            <button>-</button>
+        <div id="player_1_life_counter">
+            <button onclick="increase_player_1()">+</button>
+            <H2 id="p1_health">40</H2>
+            <button onclick="decrease_player_1()">-</button>
         </div>
-        <div class="right_player_life_counter">
-            <button>+</button>
-            <H1>40</H1>
-            <button>-</button>
+        <div id="player_2_life_counter">
+            <button onclick="increase_player_2()">+</button>
+            <H2 id="p2_health">40</H2>
+            <button onclick="decrease_player_2()">-</button>
         </div>
-        <div class="left_player_life_counter">
-            <button>+</button>
-            <H1>40</H1>
-            <button>-</button>
+        <div id="player_3_life_counter">
+            <button onclick="increase_player_3()">+</button>
+            <H2 id="p3_health">40</H2>
+            <button onclick="decrease_player_3()">-</button>
         </div>
-        <div class="right_player_life_counter">
-            <button>+</button>
-            <H1>40</H1>
-            <button>-</button>
+        <div id="player_4_life_counter">
+            <button onclick="increase_player_4()">+</button>
+            <H2 id="p4_health">40</H2>
+            <button onclick="decrease_player_4()">-</button>
         </div>
     </div>
+    <script src="scripts.js"></script>
 </body>
 
 </html>
